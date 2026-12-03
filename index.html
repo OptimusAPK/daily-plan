@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Plan</title>
+<meta name="description" content="Daily diet and training plan with exercise animations.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <h1>My Daily Plan</h1>
+  <div class="targets" id="targets"></div>
+  <div class="weekrow" role="group" aria-label="Training week" id="weeks"></div>
+  <nav class="days" id="days" aria-label="Day of the week"></nav>
+</header>
+
+<main>
+  <h2 id="dayTitle"></h2>
+
+  <section aria-labelledby="dietH">
+    <h3 id="dietH">Diet and schedule</h3>
+    <ol class="timeline" id="timeline"></ol>
+    <ul class="limits" id="limits"></ul>
+  </section>
+
+  <section aria-labelledby="trainH">
+    <h3 id="trainH">Training</h3>
+    <p class="muted" id="trainSub"></p>
+    <ul class="exlist" id="exlist"></ul>
+    <p class="muted" id="rules"></p>
+  </section>
+
+  <section>
+    <details>
+      <summary>Weekly shopping list</summary>
+      <dl class="shop" id="shop"></dl>
+    </details>
+  </section>
+</main>
+
+<footer>Personal plan. Not medical advice.</footer>
+
+<dialog id="modal" aria-labelledby="mTitle">
+  <div class="mhead">
+    <div>
+      <h3 id="mTitle"></h3>
+      <p class="muted" id="mMuscle"></p>
+    </div>
+    <button class="close" id="mClose" aria-label="Close">×</button>
+  </div>
+  <div class="anim" id="anim"></div>
+  <div class="animbar">
+    <span id="phase" aria-live="off"></span>
+    <button id="playBtn" type="button">Pause</button>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div id="tracker"></div>
+  <ul class="cues" id="cues"></ul>
+</dialog>
+
+<script src="data.js"></script>
+<script src="exercises.js"></script>
+<script src="animations.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
